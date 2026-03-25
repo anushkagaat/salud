@@ -1,0 +1,50 @@
+{
+  "document_name": "Microsoft Word - Harrisburg Medical Center_Payment Appendix_FY25 Rates effective 4.1.24",
+  "payer_name": "UnitedHealthcare",
+  "facility_name": "Harrisburg Medical Center",
+  "effective_date": "04/01/2024",
+  "contract_terms": "Duration and renewal terms are not mentioned in the provided contract text.",
+  "reimbursement_methodologies": [
+    "DRG"
+  ],
+  "fee_schedules": [
+    {
+      "description": "No fee schedule information is present in the provided contract text."
+    }
+  ],
+  "exceptions_and_carve_outs": [
+    "Observation",
+    "Customer Expenses",
+    "Services furnished by Facility on the Facility's premises",
+    "use of a bed and periodic monitoring by Facility's nursing or other staff",
+    "Services excluded from coverage or reimbursement",
+    "Sections 3.4 and/or 3.5 of this Appendix"
+  ],
+  "special_provisions": [
+    "any time limitations otherwise set forth in the Agreement.",
+    "additional payment and are not considered in any calculation for payment.",
+    "change according to this Section as a result of changes to Facility's",
+    "payment under this Appendix. In the event Facility is a party to another agreement with United or",
+    "the revised",
+    "s to Inpatient Covered Services",
+    "the"
+  ],
+  "timely_filing_deadlines": [
+    "No specific timely_filing_deadlines were mentioned in the contract text"
+  ],
+  "authorization_requirements": [
+    "Admission",
+    "Observation"
+  ],
+  "source_sections": [
+    "APPLICABILITY"
+  ],
+  "raw_evidence": {
+    "total_pages": 3,
+    "tables_found": 3,
+    "text_length": 25325,
+    "dates_found": [
+      "04/01/2024"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "document_name": "Microsoft Word - Harrisburg Medical Center Payment Appendix_FY26_5.1.25 Adjusted Rates",
+  "payer_name": "UnitedHealthcare",
+  "facility_name": "Harrisburg Medical Center",
+  "effective_date": "05/01/2025",
+  "contract_terms": "contract_rate, duration, renewal_terms, effective_date, applicability, definitions, contract_terms, customarry_charge, eligible_charges, ms-drsg, observation, ppr, physician",
+  "reimbursement_methodologies": [
+    "DRG"
+  ],
+  "fee_schedules": [
+    {
+      "description": "No fee schedule information was found in the provided contract text."
+    }
+  ],
+  "exceptions_and_carve_outs": [
+    "Observation",
+    "Customer Expenses",
+    "Sections 3.4 and/or 3.5 of this Appendix"
+  ],
+  "special_provisions": [
+    "any time limitations otherwise set forth in the Agreement.",
+    "additional payment and are not considered in any calculation for payment.",
+    "change according to this Section as a result of changes to Facility's",
+    "payment under this Appendix. In the event Facility is a party to another agreement with United or",
+    "the revised",
+    "s to Inpatient Covered Services",
+    "the"
+  ],
+  "timely_filing_deadlines": [],
+  "authorization_requirements": [
+    "Admission requires order of a Physician",
+    "Observation requires order of a Physician"
+  ],
+  "source_sections": [
+    "APPLICABILITY"
+  ],
+  "raw_evidence": {
+    "total_pages": 3,
+    "tables_found": 3,
+    "text_length": 25351,
+    "dates_found": [
+      "05/01/2025"
+    ]
+  }
+}

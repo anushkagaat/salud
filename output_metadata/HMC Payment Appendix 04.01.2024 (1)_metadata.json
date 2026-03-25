@@ -1,0 +1,34 @@
+{
+  "document_name": "Microsoft Word - Harrisburg Medical Center_Payment Appendix_FY25 Rates effective 4.1.24",
+  "payer_name": "[MISSING]",
+  "facility_name": "[MISSING]",
+  "effective_date": "04/01/2024",
+  "contract_terms": "[MISSING]",
+  "reimbursement_methodologies": [
+    "DRG"
+  ],
+  "fee_schedules": [],
+  "exceptions_and_carve_outs": [],
+  "special_provisions": [
+    "s to Inpatient Covered Services",
+    "payment under this Appendix. In the event Facility is a party to another agreement with United or",
+    "the",
+    "the revised",
+    "additional payment and are not considered in any calculation for payment.",
+    "any time limitations otherwise set forth in the Agreement.",
+    "change according to this Section as a result of changes to Facility's"
+  ],
+  "timely_filing_deadlines": [],
+  "authorization_requirements": [],
+  "source_sections": [
+    "APPLICABILITY"
+  ],
+  "raw_evidence": {
+    "total_pages": 3,
+    "tables_found": 3,
+    "text_length": 25325,
+    "dates_found": [
+      "04/01/2024"
+    ]
+  }
+}

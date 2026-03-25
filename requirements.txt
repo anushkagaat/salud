@@ -2,3 +2,10 @@ pdfplumber==0.10.4
 groq==0.4.0
 python-dotenv==1.0.0
 pydantic==2.5.0
+
+# Optional: OCR support for scanned documents
+# Uncomment to enable OCR capabilities:
+# pytesseract==0.3.13
+# pillow>=8.0.0  (for image processing)
+# Note: Also requires installing Tesseract OCR engine from:
+# https://github.com/UB-Mannheim/tesseract/wiki
